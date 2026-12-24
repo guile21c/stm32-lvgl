@@ -116,7 +116,7 @@ static void touch_read_cb(lv_indev_t *indev, lv_indev_data_t *data)
       x = ((x <= 3000 ? 3870 : 3800) - x) / 15;
       y = (y - 360) / 11;
       lx = LV_CLAMP(0, x, LCD_W - 1);
-      ly = LV_CLAMP(0, y, LCD_H - 1);
+      ly = LCD_H - 1 - LV_CLAMP(0, y, LCD_H - 1);
     }
   }
   ts_wr(0x4B, 0x01);
