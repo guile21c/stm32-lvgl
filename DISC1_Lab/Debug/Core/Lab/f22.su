@@ -1,0 +1,12 @@
+../Core/Lab/f22.c:22:17:f22_stats	4	static
+../Core/Lab/f22.c:23:10:f22_burst_left	4	static
+../Core/Lab/f22.c:26:32:f22_now_us	8	static
+../Core/Lab/f22.c:31:13:busy_wait_us	24	static
+../Core/Lab/f22.c:38:13:apply	16	static
+../Core/Lab/f22.c:45:13:note_backlog	16	static
+../Core/Lab/f22.c:51:13:finish_tick	24	static
+../Core/Lab/f22.c:65:6:f22_model_tick	24	static
+../Core/Lab/f22.c:103:13:producer_task	24	static
+../Core/Lab/f22.c:119:12:f22_init	24	static
+../Core/Lab/f22.c:127:6:f22_start_burst	8	static
+../Core/Lab/f22.c:135:6:f22_reset	56	static

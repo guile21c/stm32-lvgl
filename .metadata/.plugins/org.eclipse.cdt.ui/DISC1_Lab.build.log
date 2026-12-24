@@ -1,0 +1,10 @@
+12:24:49 **** Incremental Build of configuration Debug for project DISC1_Lab ****
+make -j7 all 
+arm-none-eabi-size  DISC1_Lab.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 500596	    512	 138144	 639252	  9c114	DISC1_Lab.elf
+Finished building: default.size.stdout
+ 
+
+12:24:50 Build Finished. 0 errors, 0 warnings. (took 736ms)
+

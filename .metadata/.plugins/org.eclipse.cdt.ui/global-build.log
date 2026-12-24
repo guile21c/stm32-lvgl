@@ -1,0 +1,21 @@
+11:42:02 **** Incremental Build of configuration Debug for project stm32-lvgl ****
+make -j7 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../Core/Inc -I../USB_HOST/App -I../USB_HOST/Target -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -I../Middlewares/ST/STM32_USB_Host_Library/Core/Inc -I../Middlewares/ST/STM32_USB_Host_Library/Class/CDC/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "stm32-lvgl.elf" @"objects.list"   -mcpu=cortex-m4 -T"/Users/admin/STM32CubeIDE/workspace_2.2.0/stm32-lvgl/STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="stm32-lvgl.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: stm32-lvgl.elf
+ 
+arm-none-eabi-size  stm32-lvgl.elf 
+arm-none-eabi-objdump -h -S stm32-lvgl.elf  > "stm32-lvgl.list"
+   text	   data	    bss	    dec	    hex	filename
+  53536	    128	  38288	  91952	  16730	stm32-lvgl.elf
+Finished building: default.size.stdout
+ 
+Finished building: stm32-lvgl.list
+ 
+11:43:33 **** Incremental Build of configuration Debug for project stm32-lvgl ****
+make -j7 all 
+arm-none-eabi-size  stm32-lvgl.elf 
+   text	   data	    bss	    dec	    hex	filename
+  53536	    128	  38288	  91952	  16730	stm32-lvgl.elf
+Finished building: default.size.stdout
+ 

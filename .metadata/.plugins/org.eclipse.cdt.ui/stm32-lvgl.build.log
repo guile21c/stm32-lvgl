@@ -1,0 +1,10 @@
+11:43:33 **** Incremental Build of configuration Debug for project stm32-lvgl ****
+make -j7 all 
+arm-none-eabi-size  stm32-lvgl.elf 
+   text	   data	    bss	    dec	    hex	filename
+  53536	    128	  38288	  91952	  16730	stm32-lvgl.elf
+Finished building: default.size.stdout
+ 
+
+11:43:34 Build Finished. 0 errors, 0 warnings. (took 82ms)
+

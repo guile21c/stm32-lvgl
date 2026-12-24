@@ -1,0 +1,11 @@
+../Core/Lab/lab_port.c:18:13:flush_cb	48	static
+../Core/Lab/lab_port.c:36:13:i2c3_unstick	56	static
+../Core/Lab/lab_port.c:77:12:vt_match	64	static
+../Core/Lab/lab_port.c:98:12:vt_step	88	static
+../Core/Lab/lab_port.c:131:13:touch_cb	24	static
+../Core/Lab/lab_port.c:158:17:tick_cb	8	static
+../Core/Lab/lab_port.c:160:13:gui_task	48	static
+../Core/Lab/lab_port.c:196:6:lab_board_init	56	static
+../Core/Lab/lab_port.c:219:6:lab_start	16	static
+../Core/Lab/lab_port.c:225:6:lab_button_irq_enable	40	static
+../Core/Lab/lab_port.c:234:6:vApplicationGetTimerTaskMemory	24	static
