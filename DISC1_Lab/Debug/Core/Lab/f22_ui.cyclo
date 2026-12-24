@@ -1,9 +1,0 @@
-../Core/Lab/f22_ui.c:20:18:box	1
-../Core/Lab/f22_ui.c:33:18:text	1
-../Core/Lab/f22_ui.c:42:13:start_clicked	2
-../Core/Lab/f22_ui.c:43:13:reset_clicked	2
-../Core/Lab/f22_ui.c:45:13:button	1
-../Core/Lab/f22_ui.c:55:13:heartbeat_x	1
-../Core/Lab/f22_ui.c:57:6:f22_ui_create	6
-../Core/Lab/f22_ui.c:111:13:put	3
-../Core/Lab/f22_ui.c:117:6:f22_ui_set_view	1

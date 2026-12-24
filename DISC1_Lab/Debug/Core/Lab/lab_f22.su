@@ -1,6 +1,0 @@
-../Core/Lab/lab_f22.c:18:10:f22_now_us	32	static
-../Core/Lab/lab_f22.c:30:13:on_start	4	static
-../Core/Lab/lab_f22.c:32:13:on_reset	8	static
-../Core/Lab/lab_f22.c:39:6:lab_init	8	static
-../Core/Lab/lab_f22.c:47:6:lab_ui_create	8	static
-../Core/Lab/lab_f22.c:54:6:lab_ui_poll	56	static
