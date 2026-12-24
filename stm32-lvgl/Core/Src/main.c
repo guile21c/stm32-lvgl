@@ -23,6 +23,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "lvgl.h"
+#include "lvgl_port.h"
 
 /* USER CODE END Includes */
 
@@ -123,6 +125,7 @@ int main(void)
   MX_TIM1_Init();
   MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
+  lcd_panel_init();
 
   /* USER CODE END 2 */
 
@@ -545,6 +548,22 @@ static void MX_FMC_Init(void)
   }
 
   /* USER CODE BEGIN FMC_Init 2 */
+  FMC_SDRAM_CommandTypeDef cmd = {0};
+  cmd.CommandTarget = FMC_SDRAM_CMD_TARGET_BANK2;
+  cmd.AutoRefreshNumber = 1;
+  cmd.CommandMode = FMC_SDRAM_CMD_CLK_ENABLE;
+  if (HAL_SDRAM_SendCommand(&hsdram1, &cmd, 1000) != HAL_OK) Error_Handler();
+  HAL_Delay(1);
+  cmd.CommandMode = FMC_SDRAM_CMD_PALL;
+  if (HAL_SDRAM_SendCommand(&hsdram1, &cmd, 1000) != HAL_OK) Error_Handler();
+  cmd.CommandMode = FMC_SDRAM_CMD_AUTOREFRESH_MODE;
+  cmd.AutoRefreshNumber = 4;
+  if (HAL_SDRAM_SendCommand(&hsdram1, &cmd, 1000) != HAL_OK) Error_Handler();
+  cmd.CommandMode = FMC_SDRAM_CMD_LOAD_MODE;
+  cmd.AutoRefreshNumber = 1;
+  cmd.ModeRegisterDefinition = 0x0230;
+  if (HAL_SDRAM_SendCommand(&hsdram1, &cmd, 1000) != HAL_OK) Error_Handler();
+  if (HAL_SDRAM_ProgramRefreshRate(&hsdram1, 542) != HAL_OK) Error_Handler();
 
   /* USER CODE END FMC_Init 2 */
 }
@@ -656,10 +675,12 @@ void StartDefaultTask(void const * argument)
   /* init code for USB_HOST */
   MX_USB_HOST_Init();
   /* USER CODE BEGIN 5 */
-  /* Infinite loop */
+  lvgl_port_init();
+  app_ui_create();
   for(;;)
   {
-    osDelay(1);
+    lv_timer_handler();
+    osDelay(5);
   }
   /* USER CODE END 5 */
 }
